@@ -1,0 +1,4 @@
+{"timestamp":"2026-11-28T18:00:00Z","type":"session_meta","payload":{"id":"sess-demo-arch-003","cwd":"/Users/demo/workspace/docs","cli_version":"0.44.0","timestamp":"2026-11-28T18:00:00Z"}}
+{"timestamp":"2026-11-28T18:01:00Z","type":"turn_context","payload":{"turn_id":"turn-1","model":"gpt-5-codex"}}
+{"timestamp":"2026-11-28T18:02:00Z","type":"response_item","payload":{"type":"message","role":"user","content":"Draft a concise open-source release checklist."}}
+{"timestamp":"2026-11-28T18:04:00Z","type":"response_item","payload":{"type":"message","role":"assistant","content":"Checklist: 1) Run pytest, 2) Update CHANGELOG.md, 3) Tag v0.1.0."}}

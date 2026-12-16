@@ -1,0 +1,7 @@
+{
+  "id": "auto-weekly-deps",
+  "name": "Weekly Dependency Audit",
+  "schedule": "0 9 * * 1",
+  "prompt": "Check outdated packages and summarize changelog highlights.",
+  "enabled": true
+}

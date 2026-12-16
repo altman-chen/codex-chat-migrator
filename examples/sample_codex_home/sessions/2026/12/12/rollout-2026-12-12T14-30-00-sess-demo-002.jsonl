@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-12T14:30:00Z","type":"session_meta","payload":{"id":"sess-demo-002","cwd":"/Users/demo/workspace/http-sdk","cli_version":"0.45.0","timestamp":"2026-12-12T14:30:00Z"}}
+{"timestamp":"2026-12-12T14:31:00Z","type":"turn_context","payload":{"turn_id":"turn-1","model":"gpt-5-codex","cwd":"/Users/demo/workspace/http-sdk"}}
+{"timestamp":"2026-12-12T14:31:10Z","type":"event_msg","payload":{"type":"user_message","message":"Add exponential backoff retry for HTTP 502 and 503 responses."}}
+{"timestamp":"2026-12-12T14:35:00Z","type":"event_msg","payload":{"type":"agent_message","message":"Added bounded exponential backoff with jitter for 502/503 responses and unit tests."}}
+{"timestamp":"2026-12-12T14:35:05Z","type":"token_usage_record","payload":{"usage":{"input_tokens":610,"output_tokens":245,"total_tokens":855}}}
